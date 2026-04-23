@@ -1,6 +1,9 @@
 # Credentials – ne jamais committer
 .env
 
+# Document interne CCC
+presentation_projet.md
+
 # Environnement virtuel Python
 venv/
 
