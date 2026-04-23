@@ -1,0 +1,26 @@
+# Credentials – ne jamais committer
+.env
+
+# Environnement virtuel Python
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Rapports générés (ignorés, trop lourds et recréables)
+reports/*.xlsx
+reports/*.csv
+reports/*.png
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
